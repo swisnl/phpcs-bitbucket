@@ -8,6 +8,7 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 
 ### Changed
 
+- Require swisnl/bitbucket-reports 1.0 (dropped support for 0.1).
 - Internal optimizations
 
 ## [0.1.0] - 2023-12-22
